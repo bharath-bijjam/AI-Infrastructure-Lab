@@ -1,10 +1,8 @@
-# Day 1 --- Introduction to AI Infrastructure
+#  Introduction to AI Infrastructure
 
 ## Beginner-to-in-depth notes with architecture and UML-style diagrams
 
-**Course:** The Complete Guide to AI Infrastructure: Zero to Hero\
-**Week:** 1 · **Day:** 1\
-**Scope:** These notes follow the Day 1 material supplied by the
+
 learner: 1. What Is AI Infrastructure? The Engine Behind AI 2. Why AI
 Needs Specialized Infrastructure 3. Key Components of AI Infrastructure
 4. AI Infrastructure in Action 5. Looking Ahead: The Future of AI
@@ -1419,55 +1417,6 @@ Attempt the questions first, then use this section to check yourself.
     code.
 25. Running resources, storage and network services may continue to
     incur charges.
-
-------------------------------------------------------------------------
-
-# 10. Day 1 Self-Assessment
-
-Mark an item only when you can explain it without simply reading the
-definition.
-
--   [ ] I can explain AI infrastructure using a simple analogy.
--   [ ] I can explain why an AI model needs infrastructure.
--   [ ] I can draw and explain the three infrastructure layers.
--   [ ] I understand why AI workloads can require specialized compute.
--   [ ] I can explain parallel processing.
--   [ ] I understand why data delivery and storage performance matter.
--   [ ] I can explain latency and throughput with examples.
--   [ ] I can explain compute, storage, networking, orchestration,
-    monitoring and security.
--   [ ] I can trace a generative AI request through a simplified system.
--   [ ] I can explain healthcare, financial services and edge-plus-cloud
-    examples.
--   [ ] I understand specialized chips, hybrid deployments, Green AI and
-    IaC.
--   [ ] I can draw the complete high-level AI infrastructure diagram.
-
-If some boxes remain unchecked, revisit those sections. It is normal to
-need more than one revision.
-
-------------------------------------------------------------------------
-
-# 11. Suggested GitHub Placement
-
-Use a structure like this:
-
-``` text
-Awesome-AI-Infrastructure/
-└── 01_Introduction_to_AI_Infrastructure/
-    ├── README.md
-    └── Day_1_Introduction_to_AI_Infrastructure.md
-```
-
-Suggested commit message:
-
-``` text
-docs: add detailed Day 1 introduction to AI infrastructure
-```
-
-GitHub supports Mermaid diagrams in Markdown in many repository views.
-If a diagram does not render in a particular editor, check that editor's
-Mermaid support.
 
 ------------------------------------------------------------------------
 
