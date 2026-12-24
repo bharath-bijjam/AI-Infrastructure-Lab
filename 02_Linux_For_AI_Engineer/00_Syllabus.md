@@ -12,7 +12,7 @@
 
 ### What You Learn
 
-- [ ] What is Linux?
+- [x] What is Linux?
 - [ ] Linux kernel vs Linux operating system
 - [ ] Linux distributions — Ubuntu, Debian, Fedora, RHEL
 - [ ] Linux architecture
